@@ -77,14 +77,16 @@ export default function Projects() {
               </div>
 
               {/* Screenshot */}
-              <div className="hidden lg:block flex-shrink-0 w-72 mt-1 relative" style={{ height: '176px' }}>
-                <Image
-                  src={featured.screenshot}
-                  alt="Game Veredito UI"
-                  fill
-                  className="rounded-xl border border-[#1f1f1f] object-cover object-top"
-                />
-              </div>
+              {featured.screenshot && (
+                <div className="hidden lg:block flex-shrink-0 w-72 mt-1 relative" style={{ height: '176px' }}>
+                  <Image
+                    src={featured.screenshot}
+                    alt={`${featured.name} UI`}
+                    fill
+                    className="rounded-xl border border-[#1f1f1f] object-cover object-top"
+                  />
+                </div>
+              )}
             </div>
           </div>
         )}

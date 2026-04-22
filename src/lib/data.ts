@@ -5,7 +5,7 @@ export const projects = [
     description:
       'App web que analisa jogos da Steam com IA e dá um veredicto de compra. Cole o link de qualquer jogo, receba uma análise honesta baseada em reviews reais — sem marketing, em segundos.',
     stack: ['FastAPI', 'HTMX', 'Jinja2', 'Tailwind', 'Gemini 2.5 Flash', 'Pydantic'],
-    github: 'https://github.com/andrebonfim',
+    github: 'https://github.com/andrebonfim/game-veredito',
     demo: '',
     featured: true,
     screenshot: '/game-veredito-screenshot.png',

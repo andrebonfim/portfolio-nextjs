@@ -17,13 +17,28 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: 'André Luis Bonfim — Software Engineer',
   description:
-    'Engenheiro de Software especializado em Python, FastAPI e Django. Disponível para vagas remotas.',
+    'Engenheiro de Software focado em Python (FastAPI/Django) e tecnologias front-end modernas como Next.js, React e Tailwind CSS. Desenvolvimento de sistemas de alta performance e disponibilidade.',
   icons: { icon: '/favicon.svg' },
   openGraph: {
     title: 'André Luis Bonfim — Software Engineer',
-    description: 'Construo sistemas que funcionam. Python · FastAPI · Django · PostgreSQL',
+    description: 'Construo sistemas que funcionam. Python · FastAPI · Django · PostgreSQL. Foco em performance e arquitetura limpa.',
+    url: 'https://andrebonfim.dev',
     type: 'website',
     locale: 'pt_BR',
+    images: [
+      {
+        url: 'https://andrebonfim.dev/og-image.png',
+        width: 1200,
+        height: 630,
+        alt: 'André Luis Bonfim — Software Engineer',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'André Luis Bonfim — Software Engineer',
+    description: 'Engenheiro de Software focado em Python, FastAPI, Django e Next.js.',
+    images: ['https://andrebonfim.dev/og-image.png'],
   },
 }
 

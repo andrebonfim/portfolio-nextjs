@@ -28,7 +28,7 @@ export default function Projects() {
               {/* Text */}
               <div className="flex-1">
                 <h3 className="text-xl sm:text-2xl font-semibold tracking-tight text-white mb-3">{featured.name}</h3>
-                <p className="text-[#6b6b6b] leading-relaxed mb-6 max-w-xl">{featured.description}</p>
+                <p className="text-[#999] leading-relaxed mb-6 max-w-xl">{featured.description}</p>
 
                 {/* Stack badges */}
                 <div className="flex flex-wrap gap-2 mb-7">
@@ -117,7 +117,7 @@ export default function Projects() {
                     )}
                   </div>
                   <h3 className="text-base font-semibold text-white mb-2 tracking-tight">{project.name}</h3>
-                  <p className="text-sm text-[#555] leading-relaxed mb-5 flex-1">{project.description}</p>
+                  <p className="text-sm text-[#777] leading-relaxed mb-5 flex-1">{project.description}</p>
                   <div className="flex flex-wrap gap-1.5 mb-4">
                     {project.stack.map((tech) => (
                       <span
@@ -152,9 +152,9 @@ export default function Projects() {
                 </div>
               ))}
               {isOdd && (
-                <div className="border border-dashed border-[#141414] rounded-xl p-6 flex flex-col items-center justify-center text-center opacity-30 cursor-default min-h-[180px]">
-                  <span className="font-mono text-[10px] text-[#555] tracking-widest uppercase mb-1">em breve</span>
-                  <span className="font-mono text-[11px] text-[#333]">próximo projeto_</span>
+                <div className="border border-dashed border-[#2a2a2a] rounded-xl p-6 flex flex-col items-center justify-center text-center opacity-60 cursor-default min-h-[180px]">
+                  <span className="font-mono text-[10px] text-[#666] tracking-widest uppercase mb-1">em breve</span>
+                  <span className="font-mono text-[11px] text-[#555]">próximo projeto_</span>
                 </div>
               )}
             </div>
@@ -162,7 +162,7 @@ export default function Projects() {
         })()}
 
         {/* More coming */}
-        <div className="mt-4 border border-dashed border-[#1a1a1a] rounded-xl p-6 flex items-center justify-center opacity-40">
+        <div className="mt-4 border border-dashed border-[#222] rounded-xl p-5 flex items-center justify-center">
           <span className="font-mono text-[11px] text-[#555] tracking-widest">mais projetos em breve ...</span>
         </div>
 

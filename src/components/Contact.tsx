@@ -49,7 +49,7 @@ export default function Contact() {
             <h2 className="text-xl sm:text-2xl font-semibold tracking-tight text-white">Contato</h2>
             <span className="font-mono text-xs text-[#444]">// vamos conversar</span>
           </div>
-          <p className="text-[#555] mb-10 text-sm leading-relaxed">
+          <p className="text-[#777] mb-10 text-sm leading-relaxed">
             Disponível para oportunidades remotas em desenvolvimento backend e full-stack.
             Respondo rápido — ProtonMail ou LinkedIn.
           </p>

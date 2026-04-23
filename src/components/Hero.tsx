@@ -30,7 +30,7 @@ export default function Hero() {
           </h1>
 
           {/* Subline */}
-          <p className="text-base sm:text-lg text-[#6b6b6b] leading-relaxed mb-8 sm:mb-10 max-w-lg fade-up fade-up-3">
+          <p className="text-base sm:text-lg text-[#888] leading-relaxed mb-8 sm:mb-10 max-w-lg fade-up fade-up-3">
             Engenheiro de Software com background em infraestrutura de TI.
             Atuo com Python, FastAPI e Django — focado em vagas remotas.
           </p>

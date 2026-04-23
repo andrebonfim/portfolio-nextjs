@@ -15,11 +15,11 @@ export default function About() {
 
           {/* Right: bio */}
           <div>
-            <p className="text-[#a1a1a1] text-base sm:text-lg leading-relaxed mb-5">
+            <p className="text-[#bbb] text-base sm:text-lg leading-relaxed mb-5">
               Engenheiro de Software recém-formado com sólida experiência em infraestrutura de TI —
               suporte, redes, servidores Linux, diagnóstico em ambiente de produção.
             </p>
-            <p className="text-[#6b6b6b] text-sm sm:text-base leading-relaxed mb-8">
+            <p className="text-[#888] text-sm sm:text-base leading-relaxed mb-8">
               Essa base técnica me faz entender sistemas de ponta a ponta: do servidor à interface.
               Hoje construo aplicações web com Python, FastAPI e Django, com foco em
               código limpo, performance e entrega real.

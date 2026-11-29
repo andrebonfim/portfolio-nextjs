@@ -19,6 +19,7 @@ export const metadata: Metadata = {
   description:
     'Engenheiro de Software focado em Python (FastAPI/Django) e tecnologias front-end modernas como Next.js, React e Tailwind CSS. Desenvolvimento de sistemas de alta performance e disponibilidade.',
   icons: { icon: '/favicon.svg' },
+  other: { 'fediverse:creator': '@andrebonfim@mastodon.social' },
   openGraph: {
     title: 'André Luis Bonfim — Software Engineer',
     description: 'Construo sistemas que funcionam. Python · FastAPI · Django · PostgreSQL. Foco em performance e arquitetura limpa.',
@@ -50,6 +51,10 @@ export default function RootLayout({
       lang="pt-BR"
       className={`${inter.variable} ${jetbrainsMono.variable} scroll-smooth`}
     >
+      <head>
+        <link rel="me" href="https://mastodon.social/@andrebonfim" />
+        <link rel="me" href="https://bsky.app/profile/andrebonfim.dev" />
+      </head>
       <body>{children}</body>
     </html>
   )
